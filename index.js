@@ -1,11 +1,10 @@
-var randomnumber1 = Math.floor(Math.random()*6)+1;
-var randomimage1 = "dice"+randomnumber1+".png";
-var randomImageSource = "images/"+randomimage1;
-var image1 = document.querySelector("imag")[0];
-image1.setAttribute("src",randomImageSource);
+var randomNumber1 = Math.floor(Math.random() * 6) + 1;
+var randomImageSource1 = "images/dice" + randomNumber1 + ".png";
+var randomNumber2 = Math.floor(Math.random() * 6) + 1;
+var randomImageSource2 = "images/dice" + randomNumber2 + ".png";
+var images = document.querySelectorAll("img");
 
-var randomnumber2 = Math.floor(Math.random()*6)+1;
-var randomimage2 = "dice"+randomnumber2+".png";
-var randomImageSource = "images/"+randomimage2;
-var image2 = document.querySelector("imag")[1];
-image2.setAttribute("src",randomImageSource);
+if (images.length >= 2) {
+    images[0].setAttribute("src", randomImageSource1);
+    images[1].setAttribute("src", randomImageSource2);
+}
